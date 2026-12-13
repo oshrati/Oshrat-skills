@@ -1,0 +1,13 @@
+# Credentials and local config
+.env
+*.env
+jira_session.json
+
+# Generated output
+bt-2029/output/
+__pycache__/
+*.pyc
+
+# Internal program data - do not publish
+bt-2029/cpur_history.json
+*.pptx
